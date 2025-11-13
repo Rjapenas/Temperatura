@@ -1,0 +1,44 @@
+body{
+    background-image: url(imagens/clima.jfif);
+    background-size: 100vw 100vh;
+    background-repeat: no-repeat; 
+    padding: 35px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.weather-app{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(255, 255, 255, 0.2);
+    height: 500px;
+    width: 1000px;
+    border-radius: 30px;
+    backdrop-filter: blur(3px);
+}
+
+#weather-result{
+    display: flex;
+    flex-direction: column;
+    padding: 60px;
+}
+#btn{
+    border-radius: 40px;
+    height: 40px;
+    width: 150px;
+    background-color: rgb(123, 123, 224);
+}
+#city-input{
+    border-radius: 40px;
+    height: 40px;
+    width: 400px;
+}
+.temperatura{
+    font-size: 30px;
+}
+.descricao{
+    font-size: 30px;
+}
